@@ -15,9 +15,12 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: mkdir -p www && cp index.html www/index.html
+      - run: |
+          mkdir -p www
+          python3 -c "h=open('index.html',encoding='utf8').read();c=open('theme.css',encoding='utf8').read();open('www/index.html','w',encoding='utf8').write(h.replace('</style>',c+'</style>',1))"
       - run: npm install
       - run: npx cap add android
+      - run: pip install pillow && python3 icon.py
       - run: sed -i 's/<activity/<activity android:screenOrientation="portrait"/' android/app/src/main/AndroidManifest.xml
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
