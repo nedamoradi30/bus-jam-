@@ -1,0 +1,10 @@
+:root{--ink:#143a66!important;--bg:#bfe8ff!important;--panel:#4b5365!important;--slot:#3a4252!important;--btn:#ff8a1f!important}
+html,body{background:linear-gradient(#3aa9ff,#9fdcff 35%,#e6f6ff 70%) fixed!important}
+body::before{content:"BUS JAM";font-size:44px;font-weight:900;letter-spacing:2px;line-height:1.1;color:#ffc21a;-webkit-text-stroke:2px #1a4fa3;paint-order:stroke fill;text-shadow:0 4px 0 #1a4fa3,0 8px 10px rgba(0,0,0,.25)}
+body::after{content:"🚦 🚧 🏙️";font-size:26px}
+#top{background:rgba(255,255,255,.9);border-radius:14px;padding:6px 14px;box-sizing:border-box}
+#hint{color:#143a66;font-weight:700;opacity:1}
+#board{background-color:#4b5365!important;outline:5px solid #ffb300;box-shadow:0 0 0 8px #1a4fa3,0 10px 20px rgba(0,0,0,.3)}
+.slot{background:#3a4252;border:2px dashed #ffd24d}
+.slot.on{border:2px solid #fff}
+button{background:linear-gradient(#ffb02e,#ff7a00)!important;color:#fff!important;border:2px solid #b85300;box-shadow:0 4px 0 #b85300;text-shadow:0 1px 0 rgba(0,0,0,.3)}
