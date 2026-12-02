@@ -8,4 +8,19 @@ body::after{content:"🚦 🚧 🏙️";font-size:26px}
 .slot{background:#3a4252;border:2px dashed #ffd24d}
 .slot.on{border:2px solid #fff}
 button{background:linear-gradient(#ffb02e,#ff7a00)!important;color:#fff!important;border:2px solid #b85300;box-shadow:0 4px 0 #b85300;text-shadow:0 1px 0 rgba(0,0,0,.3)}
-</style><script>window.addEventListener('load',function(){var K='busjam_level';try{var v=parseInt(localStorage.getItem(K));if(v>1){level=v}}catch(e){}var s0=start;start=function(){s0();try{localStorage.setItem(K,level)}catch(e){}};start()});</script><style>
+</style><script>
+(function(){
+var APP='1659c738-8c45-4ba7-9010-2b89ad9cc3b5',ZONE='48121364-6a26-4b07-bb44-5c70b29c51dd',ready=false,pend=null;
+function ev(e){if(e&&typeof e.originalEvent!=='undefined')e=e.originalEvent;return(e&&(e.detail||e.data))||e||{}}
+function fail(){pend=null;try{Adivery.prepareRewardedAd(ZONE)}catch(x){}show('تبلیغ آماده نیست','چند لحظه بعد دوباره امتحان کنید.',[done?'دوباره':'باشه',function(){if(done)start()}])}
+document.addEventListener('deviceready',function(){try{Adivery.initialize(APP);Adivery.prepareRewardedAd(ZONE);ready=true}catch(x){}},false);
+document.addEventListener('onRewardedAdClosed',function(e){var d=ev(e),cb=pend;pend=null;if(cb&&(d.isRewarded===true||d.isRewarded==='true'))cb()},false);
+document.addEventListener('onError',function(){if(pend)fail()},false);
+document.addEventListener('onShowFailed',function(){if(pend)fail()},false);
+window.addEventListener('load',function(){
+var K='busjam_level';try{var v=parseInt(localStorage.getItem(K));if(v>1){level=v}}catch(x){}
+var s0=start;start=function(){s0();try{localStorage.setItem(K,level)}catch(x){}};
+var ad0=ad;ad=function(cb){if(typeof Adivery==='undefined'){ad0(cb);return}if(!ready){fail();return}pend=cb;try{Adivery.showAd(ZONE)}catch(x){fail()}};
+start()});
+})();
+</script><style>
