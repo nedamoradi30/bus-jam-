@@ -8,3 +8,4 @@ body::after{content:"🚦 🚧 🏙️";font-size:26px}
 .slot{background:#3a4252;border:2px dashed #ffd24d}
 .slot.on{border:2px solid #fff}
 button{background:linear-gradient(#ffb02e,#ff7a00)!important;color:#fff!important;border:2px solid #b85300;box-shadow:0 4px 0 #b85300;text-shadow:0 1px 0 rgba(0,0,0,.3)}
+</style><script>window.addEventListener('load',function(){var K='busjam_level';try{var v=parseInt(localStorage.getItem(K));if(v>1){level=v}}catch(e){}var s0=start;start=function(){s0();try{localStorage.setItem(K,level)}catch(e){}};start()});</script><style>
