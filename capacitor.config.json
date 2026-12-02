@@ -1,5 +1,5 @@
 {
-  "appId": "com.example.busjam",
+  "appId": "ir.nedamoradi.busjam",
   "appName": "Bus Jam",
   "webDir": "www",
   "android": { "allowMixedContent": false }
